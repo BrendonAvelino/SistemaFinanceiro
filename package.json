@@ -1,0 +1,18 @@
+{
+  "name": "meu-controle-financeiro",
+  "version": "1.3.2",
+  "private": true,
+  "description": "Aplicativo desktop de controle financeiro pessoal com janela própria, Node.js e SQLite",
+  "main": "main.js",
+  "scripts": {
+    "start": "node server.js",
+    "desktop": "electron .",
+    "criar-atalho": "powershell -NoProfile -ExecutionPolicy Bypass -File ./criar-atalho.ps1"
+  },
+  "devDependencies": {
+    "electron": "^38.2.0"
+  },
+  "engines": {
+    "node": ">=22.13.0"
+  }
+}
